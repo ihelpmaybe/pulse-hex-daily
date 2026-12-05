@@ -8,4 +8,4 @@ Includes `worker-src/` — Cloudflare Worker clone of the feed ([mrmcgit/hex-sta
 
 Hub: [ihelpmaybe.github.io](https://ihelpmaybe.github.io/)
 
-License: MIT path (see upstream notes in worker-src)
+License: MIT (`LICENSE`). Worker feed notes in `worker-src`.
