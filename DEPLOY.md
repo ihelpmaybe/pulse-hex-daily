@@ -23,5 +23,5 @@ Hourly cron keeps Pulse days fresh from public subgraphs + RPC. No Etherscan key
 
 ## This kit
 
-- `data/fulldatapulsechain.json` — offline snapshot (~2550 days)
-- `index.html` — local viewer (+ optional live mirror button)
+- `index.html` — viewer (Live mirror button is the default path)
+- `data/fulldata*.json` — optional offline snapshots for local Load; **not tracked in git** (multi‑MB). Drop copies beside `index.html` if you want offline Load.

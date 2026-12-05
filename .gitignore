@@ -4,3 +4,8 @@ config.env
 *.pyc
 __pycache__/
 .DS_Store
+
+# Offline snapshots stay local — Live uses the public mirror (FAT gate).
+data/fulldatapulsechain.json
+data/fulldataethereum.json
+data/burnvalue.json
