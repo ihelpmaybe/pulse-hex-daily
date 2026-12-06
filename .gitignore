@@ -4,6 +4,8 @@ config.env
 *.pyc
 __pycache__/
 .DS_Store
+_vp-run/
+_viewport_matrix.mjs
 
 # Offline snapshots stay local — Live uses the public mirror (FAT gate).
 data/fulldatapulsechain.json
