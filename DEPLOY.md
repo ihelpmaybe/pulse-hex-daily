@@ -1,4 +1,4 @@
-# Deploy your own HEX daily-stats mirror
+# Deploy your own Pulse HEX Daily feed mirror
 
 Original site: [hexdailystats.com](https://hexdailystats.com) → redirects to [hexstats.today](https://hexstats.today)  
 Original collector: [togosh/hexdailystats](https://github.com/togosh/hexdailystats) (Node + Mongo — **git frozen mid-2023**)  
