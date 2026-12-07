@@ -10,8 +10,8 @@
     "tail": "wrangler tail"
   },
   "devDependencies": {
-    "js-sha3": "^0.9.3",
-    "wrangler": "^4.0.0"
+    "js-sha3": "^0.16.0",
+    "wrangler": "^4.171.0"
   },
   "license": "MIT",
   "overrides": {
