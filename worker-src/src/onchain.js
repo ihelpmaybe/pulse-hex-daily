@@ -15,11 +15,20 @@
 // translates at the edge.
 
 export const HEX_CONTRACT = "0x2b591e99afe9f32eaa6214f7b7629768c40eeb39";
-export const ETHEREUM_RPCS = [
+const ETH_RPC_DEFAULTS = [
   "https://ethereum-rpc.publicnode.com",
   "https://eth.llamarpc.com",
   "https://rpc.ankr.com/eth",
   "https://cloudflare-eth.com",
+];
+
+/** Custom first: ETH_RPC / ETHEREUM_RPC (comma-separated) then public failover. */
+export const ETHEREUM_RPCS = [
+  ...(process.env.ETH_RPC || process.env.ETHEREUM_RPC || "")
+    .split(/[\n\r,;]+/)
+    .map((s) => s.trim())
+    .filter(Boolean),
+  ...ETH_RPC_DEFAULTS,
 ];
 
 /// HEX launch: 2019-12-03 00:00 UTC. Contract day D spans
