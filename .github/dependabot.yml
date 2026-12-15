@@ -1,4 +1,5 @@
-# Weekly npm + actions; exact pins / no automerge — review every PR.
+# Weekly npm only — this repo has no GitHub Actions workflows.
+# Exact pins / no automerge — review every PR.
 version: 2
 updates:
   - package-ecosystem: npm
@@ -20,12 +21,3 @@ updates:
         update-types:
           - "minor"
           - "patch"
-
-  - package-ecosystem: github-actions
-    directory: "/"
-    schedule:
-      interval: weekly
-      day: monday
-    open-pull-requests-limit: 3
-    labels:
-      - dependencies
