@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "js-sha3": "^0.16.0",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.176.0"
   },
   "license": "MIT",
   "overrides": {
